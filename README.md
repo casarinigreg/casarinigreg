@@ -1,3 +1,5 @@
+<head><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"></head>
+
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=5A0000&center=true&vCenter=true&width=435&lines=%F0%93%82%83%CB%96%CB%B3%C2%B7%CB%96+%D6%B4%D6%B6%D6%B8++Welcome+to+my+profile!++%CE%A8++%D6%B4%D6%B6%D6%B8%CB%96%C2%B7%CB%B3%CB%96%F0%93%82%83+%D6%B4%D6%B6%D6%B8" alt="Typing SVG" /></a>
 
 #
@@ -10,6 +12,7 @@ Atualmente estudando Analise e Desenvolvimento de Sistemas na Faculdade SPTech S
   <b>Connect with me!</b>
   
   <a class="btn-social linkedin" href="https://www.linkedin.com/in/gregory-casarini" target="_blank">
+    <i class="fa-brands fa-linkedin-in"></i> LINKEDIN
   <a href="https://instagram.com/https.gregory" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>	
   <a href = "mailto:gregory.casarini@sptech.school"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
   

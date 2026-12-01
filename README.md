@@ -9,7 +9,7 @@ Atualmente estudando Analise e Desenvolvimento de Sistemas na Faculdade SPTech S
 <div> 
   <b>Connect with me!</b>
   
-  
+  <a class="btn-social linkedin" href="https://www.linkedin.com/in/gregory-casarini" target="_blank">
   <a href="https://instagram.com/https.gregory" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>	
   <a href = "mailto:gregory.casarini@sptech.school"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
   

@@ -1,4 +1,4 @@
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=5A0000&center=true&vCenter=true&width=435&lines=%F0%93%82%83%CB%96%CB%B3%C2%B7%CB%96+%D6%B4%D6%B6%D6%B8++Welcome+to+my+profile!++%CE%A8++%D6%B4%D6%B6%D6%B8%CB%96%C2%B7%CB%B3%CB%96%F0%93%82%83+%D6%B4%D6%B6%D6%B8" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=#650090FF&center=true&vCenter=true&width=435&lines=%F0%93%82%83%CB%96%CB%B3%C2%B7%CB%96+%D6%B4%D6%B6%D6%B8++Welcome+to+my+profile!++%CE%A8++%D6%B4%D6%B6%D6%B8%CB%96%C2%B7%CB%B3%CB%96%F0%93%82%83+%D6%B4%D6%B6%D6%B8" alt="Typing SVG" /></a>
 
 <img src="banner.jpeg">
 
